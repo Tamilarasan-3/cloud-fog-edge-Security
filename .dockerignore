@@ -1,0 +1,14 @@
+﻿# .dockerignore
+.venv/
+venv/
+node_modules/
+dist/
+.git/
+__pycache__/
+*.pyc
+.pytest_cache/
+backend/data/app.db
+.env
+.env.*
+!.env.example
+*.log

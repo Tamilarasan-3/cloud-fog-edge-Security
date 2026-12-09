@@ -1,0 +1,20 @@
+﻿services:
+  - type: web
+    name: cloud-fog-edge-security
+    env: docker
+    plan: free
+    autoDeploy: true
+    healthCheckPath: /api/health
+    envVars:
+      - key: APP_ENV
+        value: production
+      - key: SECRET_KEY
+        generateValue: true
+      - key: DEMO_USERNAME
+        value: admin
+      - key: DEMO_PASSWORD
+        generateValue: true
+      - key: DATABASE_URL
+        value: sqlite:////app/backend/data/app.db
+      - key: CORS_ORIGINS
+        value: "*"
